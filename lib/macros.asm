@@ -24,14 +24,15 @@
     stx line_start+39
 }
 
-.macro Fill(char) {
+.macro Fill(char, screen_address) {
+    .var addr = (screen_address == null) ? $0400 : screen_address
     ldx #0
     lda #char
 loop: 
-    sta $0400,x
-    sta $0500,x
-    sta $0600,x
-    sta $0700,x
+    sta addr,x
+    sta addr+$100,x
+    sta addr+$200,x
+    sta addr+$300,x
     dex
     bne loop
 }
@@ -48,15 +49,18 @@ loop:
     sta $dd0d
 
     // select VIC bank 0 ($0000-$3FFF)
-    lda #%00000011
-    sta $dd00
+    //lda #%00000011
+    //sta $dd00
 
     // turn screen on, 25-row text mode
     lda #%00011011
     sta $d011
+
+    lda $dc0d
+    lda $dd0d
     // standard horizontal scroll
-    lda #%00001000
-    sta $d016 
+    //lda #%00001000
+    //sta $d016 
 
     lda #line
     sta $d012
