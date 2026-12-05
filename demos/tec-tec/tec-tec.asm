@@ -6,49 +6,18 @@
 
 *= $2000
 
-raster_01:
-    .byte 0,0,6,6,14,14,9,9,8,8,10,7,7,7,1,1,1,1,1,1
-    .byte 1,1,1,1,1,1,7,7,7,10,8,8,9,9,14,14,6,6,0,0
-
-raster_02:
-    .byte 1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0
-    .byte 1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0
-    .byte 1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0
-
-raster_00:
-    .fill 10, BLACK
-    .byte BLUE
-    .byte BLUE, BLUE, LIGHT_BLUE, BLUE, LIGHT_BLUE, LIGHT_BLUE, BLUE, LIGHT_BLUE
-    .byte LIGHT_BLUE, LIGHT_BLUE, CYAN, LIGHT_BLUE, CYAN, CYAN, LIGHT_BLUE, CYAN, CYAN
-    .byte CYAN, WHITE, WHITE, CYAN, WHITE, WHITE, CYAN, WHITE, WHITE
-    .byte WHITE, WHITE, CYAN, WHITE, WHITE, CYAN, WHITE, WHITE, CYAN
-    .byte CYAN, CYAN, LIGHT_BLUE, CYAN, CYAN, LIGHT_BLUE, CYAN, LIGHT_BLUE, LIGHT_BLUE
-    .byte LIGHT_BLUE, BLUE, LIGHT_BLUE, LIGHT_BLUE, BLUE, LIGHT_BLUE, BLUE, BLUE
-    .byte BLUE
-    .fill 10, BLACK
-    // 27 * 2 = 44
-
+.align 256
 tectec_00:
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
     .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
     .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
     .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
     .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
     .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
     .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
@@ -57,16 +26,33 @@ tectec_00:
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
+    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
+    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
+    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
+    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
+    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
+    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
+    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
+    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
+    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
+    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
     .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
     .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
     .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
     .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
 
+.align 256
 charset_pointer_00:
     .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
     .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
     .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
     .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
+    .byte $e8, $e8, $e8, $e8, $e8, $e8, $e8, $e8
+    .byte $ea, $ea, $ea, $ea, $ea, $ea, $ea, $ea
+    .byte $ec, $ec, $ec, $ec, $ec, $ec, $ec, $ec
+    .byte $ec, $ec, $ec, $ec, $ec, $ec, $ec, $ec
+    .byte $ea, $ea, $ea, $ea, $ea, $ea, $ea, $ea
+    .byte $e8, $e8, $e8, $e8, $e8, $e8, $e8, $e8
     .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
     .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
     .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
@@ -75,27 +61,26 @@ charset_pointer_00:
     .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
     .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
     .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
+    .byte $e8, $e8, $e8, $e8, $e8, $e8, $e8, $e8
+    .byte $ea, $ea, $ea, $ea, $ea, $ea, $ea, $ea
+    .byte $ec, $ec, $ec, $ec, $ec, $ec, $ec, $ec
+    .byte $ec, $ec, $ec, $ec, $ec, $ec, $ec, $ec
+    .byte $ea, $ea, $ea, $ea, $ea, $ea, $ea, $ea
+    .byte $e8, $e8, $e8, $e8, $e8, $e8, $e8, $e8
     .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
     .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
     .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
     .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
     .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
-    .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
-    .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
-    .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
-    .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
-    .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
-    .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
     .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
     .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
-    .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
-    .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
-    .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
-    .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
-    .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
-    .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
+    .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
     .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
 
+raster_00:
+    .byte 1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0
+    .byte 1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0
+    .byte 1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0
 
 // has to start on badline - 3
 .const START_LINE = $88
@@ -112,16 +97,6 @@ charset_pointer_00:
     }
 }
 
-*= $4000
-charset_00:
-    .fill 2048, 00
-charset_01:
-    .fill 2048, 00
-charset_02:
-    .fill 2048, 00
-charset_03:
-    .fill 2048, 00
-
 *= $c000
 start:
     Fill($20, $7800)
@@ -135,28 +110,32 @@ prepare_charsets_and_screen:
 
     // copy charset to new locations, offset one char per line
     ldx #0
-!:
+    
+charset_fill:
     .for(var i=0; i<8; i++) {
         lda $d000+(i*$100), x
-        .for(var j=0; j<4; j++) {
+        .for(var j=0; j<7; j++) {
             sta $4000+(i*$100)+($800*j)+(j*8), x
         }
     }
     inx
-    bne !-
+    cpx #216
+    beq !+
+    jmp charset_fill
+!:
 
     pla
     sta $01
     cli
 
+    ldx #$0
+
 write_all_chars_to_center_screen:
-    .for(var i=0; i<4; i++) {
-        ldx #$0
-    !:
+    .for(var i=0; i<7; i++) {
+!:
         txa
-        sta $79b8+(i*40),x
+        sta $79b8+(40*i),x
         inx
-        cpx #40
         bne !-
     }
 
@@ -168,9 +147,6 @@ write_all_chars_to_center_screen:
     and #%11111100
     ora #%00000010
     sta $dd00
-
-    lda #$e0
-    sta $d018
 
     lda #$00
     sta $02
@@ -230,9 +206,10 @@ stable:
 
     // we should enter stable on badline
 
-    .for (var i=0; i<40; i++) {
+    .for (var i=0; i<56; i++) {
         lda tectec_00, y // 4 cycles : 46
         //sta $d020 // sta $d016  // 4 cycles : 50
+        //sta $d021  // 4 cycles : 2
         sta $d016  // 4 cycles : 2
 
         lda charset_pointer_00, y // 56
@@ -257,8 +234,11 @@ stable:
     and #$3f
     sta tmp*/
 
-    lda $e0
+    lda #$e0
     sta $d018
+
+    lda #$00
+    sta $d016
 
     lda #$0
     sta $d020
