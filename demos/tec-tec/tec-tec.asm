@@ -6,6 +6,33 @@
 
 *= $2000
 
+screen_logo:
+    .text " 01 hello world hello world hello world "
+    .text " 02 hello world hello world hello world "
+    .text " 03 hello world hello world hello world "
+    .text " 04 hello world hello world hello world "
+    .text " 05 hello world hello world hello world "
+    .text " 06 hello world hello world hello world "
+    .text " 07 hello world hello world hello world "
+    .text " 08 hello world hello world hello world "
+    .text " 09 hello world hello world hello world "
+    .text " 10 hello world hello world hello world "
+    .text " 11 hello world hello world hello world "
+    .text " 12 hello world hello world hello world "
+    .text " 13 hello world hello world hello world "
+    .text " 14 hello world hello world hello world "
+    .text " 15 hello world hello world hello world "
+    .text " 16 hello world hello world hello world "
+    .text " 17 hello world hello world hello world "
+    .text " 18 hello world hello world hello world "
+    .text " 19 hello world hello world hello world "
+    .text " 20 hello world hello world hello world "
+    .text " 21 hello world hello world hello world "
+    .text " 22 hello world hello world hello world "
+    .text " 23 hello world hello world hello world "
+    .text " 24 hello world hello world hello world "
+    .text " 25 hello world hello world hello world "
+
 .align 256
 tectec_00:
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
@@ -15,13 +42,6 @@ tectec_00:
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
@@ -29,6 +49,8 @@ tectec_00:
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
     .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
+    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
+    .byte $cf, $cf, $cf, $cf, $cf, $cf, $cf, $cf
     .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
     .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
     .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
@@ -40,42 +62,88 @@ tectec_00:
     .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
     .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
     .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
+    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
+    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
+    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
+    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
+    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
+    .byte $c8, $c8, $c8, $c8, $c8, $c8, $c8, $c8
 
 .align 256
 charset_pointer_00:
-    .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
-    .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
-    .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
-    .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
-    .byte $e8, $e8, $e8, $e8, $e8, $e8, $e8, $e8
-    .byte $ea, $ea, $ea, $ea, $ea, $ea, $ea, $ea
-    .byte $ec, $ec, $ec, $ec, $ec, $ec, $ec, $ec
-    .byte $ec, $ec, $ec, $ec, $ec, $ec, $ec, $ec
-    .byte $ea, $ea, $ea, $ea, $ea, $ea, $ea, $ea
-    .byte $e8, $e8, $e8, $e8, $e8, $e8, $e8, $e8
-    .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
-    .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
-    .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
-    .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
-    .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
-    .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
-    .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
-    .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
-    .byte $e8, $e8, $e8, $e8, $e8, $e8, $e8, $e8
-    .byte $ea, $ea, $ea, $ea, $ea, $ea, $ea, $ea
-    .byte $ec, $ec, $ec, $ec, $ec, $ec, $ec, $ec
-    .byte $ec, $ec, $ec, $ec, $ec, $ec, $ec, $ec
-    .byte $ea, $ea, $ea, $ea, $ea, $ea, $ea, $ea
-    .byte $e8, $e8, $e8, $e8, $e8, $e8, $e8, $e8
-    .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
-    .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
-    .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
-    .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
-    .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
-    .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
-    .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
-    .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
-    .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
+    .byte $10, $10, $10, $10, $10, $10, $10, $10
+    .byte $20, $20, $20, $20, $20, $20, $20, $20
+    .byte $30, $30, $30, $30, $30, $30, $30, $30
+    .byte $40, $40, $40, $40, $40, $40, $40, $40
+    .byte $50, $50, $50, $50, $50, $50, $50, $50
+    .byte $60, $60, $60, $60, $60, $60, $60, $60
+    .byte $70, $70, $70, $70, $70, $70, $70, $70
+    .byte $80, $80, $80, $80, $80, $80, $80, $80
+    .byte $90, $90, $90, $90, $90, $90, $90, $90
+    .byte $a0, $a0, $a0, $a0, $a0, $a0, $a0, $a0
+    .byte $b0, $b0, $b0, $b0, $b0, $b0, $b0, $b0
+    .byte $c0, $c0, $c0, $c0, $c0, $c0, $c0, $c0
+    .byte $d0, $d0, $d0, $d0, $d0, $d0, $d0, $d0
+    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
+    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
+    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
+    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
+    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
+    .byte $d0, $d0, $d0, $d0, $d0, $d0, $d0, $d0
+    .byte $c0, $c0, $c0, $c0, $c0, $c0, $c0, $c0
+    .byte $b0, $b0, $b0, $b0, $b0, $b0, $b0, $b0
+    .byte $a0, $a0, $a0, $a0, $a0, $a0, $a0, $a0
+    .byte $90, $90, $90, $90, $90, $90, $90, $90
+    .byte $80, $80, $80, $80, $80, $80, $80, $80
+    .byte $70, $70, $70, $70, $70, $70, $70, $70
+    .byte $60, $60, $60, $60, $60, $60, $60, $60
+    .byte $50, $50, $50, $50, $50, $50, $50, $50
+    .byte $40, $40, $40, $40, $40, $40, $40, $40
+    .byte $30, $30, $30, $30, $30, $30, $30, $30
+    .byte $20, $20, $20, $20, $20, $20, $20, $20
+    .byte $10, $10, $10, $10, $10, $10, $10, $10
+    .byte $10, $10, $10, $10, $10, $10, $10, $10
+    .byte $10, $10, $10, $10, $10, $10, $10, $10
+
+.align 256
+charset_pointer_01:
+    .byte $10, $20, $30, $40, $50, $60, $70, $80
+    .byte $a0, $b0, $c0, $d0, $e0, $f0, $e0, $d0
+    .byte $c0, $b0, $a0, $90, $80, $70, $60, $50
+    .byte $40, $30, $20, $10, $20, $30, $40, $50
+    .byte $50, $50, $50, $50, $50, $50, $50, $50
+    .byte $60, $60, $60, $60, $60, $60, $60, $60
+    .byte $70, $70, $70, $70, $70, $70, $70, $70
+    .byte $80, $80, $80, $80, $80, $80, $80, $80
+    .byte $90, $90, $90, $90, $90, $90, $90, $90
+    .byte $a0, $a0, $a0, $a0, $a0, $a0, $a0, $a0
+    .byte $b0, $b0, $b0, $b0, $b0, $b0, $b0, $b0
+    .byte $c0, $c0, $c0, $c0, $c0, $c0, $c0, $c0
+    .byte $d0, $d0, $d0, $d0, $d0, $d0, $d0, $d0
+    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
+    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
+    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
+    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
+    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
+    .byte $d0, $d0, $d0, $d0, $d0, $d0, $d0, $d0
+    .byte $c0, $c0, $c0, $c0, $c0, $c0, $c0, $c0
+    .byte $b0, $b0, $b0, $b0, $b0, $b0, $b0, $b0
+    .byte $a0, $a0, $a0, $a0, $a0, $a0, $a0, $a0
+    .byte $90, $90, $90, $90, $90, $90, $90, $90
+    .byte $80, $80, $80, $80, $80, $80, $80, $80
+    .byte $70, $70, $70, $70, $70, $70, $70, $70
+    .byte $60, $60, $60, $60, $60, $60, $60, $60
+    .byte $50, $50, $50, $50, $50, $50, $50, $50
+    .byte $40, $40, $40, $40, $40, $40, $40, $40
+    .byte $30, $30, $30, $30, $30, $30, $30, $30
+    .byte $20, $20, $20, $20, $20, $20, $20, $20
+    .byte $10, $10, $10, $10, $10, $10, $10, $10
+    .byte $10, $10, $10, $10, $10, $10, $10, $10
+    .byte $10, $10, $10, $10, $10, $10, $10, $10
+
+.align 256
+badline_ysc:
+    .fill 256, $18 | ((0 + i) & 7)
 
 raster_00:
     .byte 1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0
@@ -83,7 +151,7 @@ raster_00:
     .byte 1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0
 
 // has to start on badline - 3
-.const START_LINE = $88
+.const START_LINE = $87
 
 .macro Delay(cycles) {
     .if (cycles < 0 || cycles == 1) {
@@ -99,7 +167,9 @@ raster_00:
 
 *= $c000
 start:
-    Fill($20, $7800)
+    .for(var i=0; i<16; i++) {
+        Fill($20, $4400+(i*$400))
+    }
 
 prepare_charsets_and_screen:
     sei
@@ -109,32 +179,32 @@ prepare_charsets_and_screen:
     sta $01
 
     // copy charset to new locations, offset one char per line
-    ldx #0
+    ldx #$ff
     
-charset_fill:
-    .for(var i=0; i<8; i++) {
-        lda $d000+(i*$100), x
-        .for(var j=0; j<7; j++) {
-            sta $4000+(i*$100)+($800*j)+(j*8), x
-        }
-    }
-    inx
-    cpx #216
-    beq !+
-    jmp charset_fill
 !:
+    lda $d000, x
+    sta $4000, x
+    lda $d100, x
+    sta $4100, x
+    dex
+    bne !-
 
     pla
     sta $01
     cli
 
-    ldx #$0
-
-write_all_chars_to_center_screen:
-    .for(var i=0; i<7; i++) {
+write_logo_to_screens:
+    .for(var i=15; i>=0; i--) {
+        ldx #(i+0)
 !:
-        txa
-        sta $79b8+(40*i),x
+        lda screen_logo+$300, x
+        sta $4700+($400*i)+i,x
+        lda screen_logo+$200, x
+        sta $4600+($400*i)+i,x
+        lda screen_logo+$100, x
+        sta $4500+($400*i)+i,x
+        lda screen_logo, x
+        sta $4400+($400*i)+i,x
         inx
         bne !-
     }
@@ -150,6 +220,9 @@ write_all_chars_to_center_screen:
 
     lda #$00
     sta $02
+
+    lda #$10
+    sta $d018
 
     InitIrq(<irq_sync_arm, >irq_sync_arm, START_LINE)
 
@@ -198,33 +271,24 @@ stable:
     // entering on cycle 1
     // delay until near the end of line,
     // leaving enough cycles to prepare next line.
-    :Delay(45) // cycle 1 + 50 : 51
+    :Delay(51) // cycle 1 + 40 : 41
 
-    // leave 2 + 4 + 4 cycles for color change
-    ldy tmp
-    //ldy #$0 // 2 cycles : 53
+    // leave 2 + 4 + 4 cycles for color change before next line
+    ldy tmp // 48
+    //tax     // 50
+    //inx
+    //inx
+    //ldy #0  // 52
 
-    // we should enter stable on badline
+    .break
 
-    .for (var i=0; i<56; i++) {
-        lda tectec_00, y // 4 cycles : 46
-        //sta $d020 // sta $d016  // 4 cycles : 50
-        //sta $d021  // 4 cycles : 2
-        sta $d016  // 4 cycles : 2
-
-        lda charset_pointer_00, y // 56
-        sta $d018                 // 60
-
-        iny        // 2 cycles : 52
-
-        // pad to next line depending on whether it's a badline
-        .var pad = 45
-    
-        .if ((i & 7) == 0) {
-            .eval pad = 2
-        }
-        
-        :Delay(pad)
+    .for (var i=0; i<8*8; i++) {
+        lda charset_pointer_00+i, y
+        sta $d018
+        lda badline_ysc + $8a + i
+        ldx tectec_00+i, y
+        sta $d011
+        stx $d016
     }
 
     nop
@@ -234,7 +298,10 @@ stable:
     and #$3f
     sta tmp*/
 
-    lda #$e0
+    lda #$1b
+    sta $d011
+
+    lda #$10
     sta $d018
 
     lda #$00
