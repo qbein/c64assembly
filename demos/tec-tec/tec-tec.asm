@@ -6,99 +6,116 @@
 
 *= $2000
 
-raster_01:
-    .byte 0,0,6,6,14,14,9,9,8,8,10,7,7,7,1,1,1,1,1,1
-    .byte 1,1,1,1,1,1,7,7,7,10,8,8,9,9,14,14,6,6,0,0
+screen_logo:
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
 
-raster_02:
-    .byte 1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0
-    .byte 1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0
-    .byte 1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0
+.align 256
+sintec:
+    .byte $03,$06,$01,$04,$07,$02,$05,$00
+    .byte $02,$05,$00,$02,$05,$07,$01,$03
+    .byte $06,$00,$01,$03,$05,$07,$00,$01
+    .byte $02,$04,$04,$05,$06,$06,$07,$07
+    .byte $07,$07,$07,$06,$06,$05,$04,$04
+    .byte $02,$01,$00,$07,$05,$03,$01,$00
+    .byte $06,$03,$01,$07,$05,$02,$00,$05
+    .byte $02,$00,$05,$02,$07,$04,$01,$06
+    .byte $04,$01,$06,$03,$00,$05,$02,$07
+    .byte $05,$02,$07,$05,$02,$00,$06,$04
+    .byte $01,$07,$06,$04,$02,$00,$07,$06
+    .byte $05,$03,$03,$02,$01,$01,$00,$00
+    .byte $00,$00,$00,$01,$01,$02,$03,$03
+    .byte $05,$06,$07,$00,$02,$04,$06,$07
+    .byte $01,$04,$06,$00,$02,$05,$07,$02
+    .byte $05,$07,$02,$05,$00,$03,$06,$01
+    .byte $03,$06,$01,$04,$07,$02,$05,$00
+    .byte $02,$05,$00,$02,$05,$07,$01,$03
+    .byte $06,$00,$01,$03,$05,$07,$00,$01
+    .byte $02,$04,$04,$05,$06,$06,$07,$07
+    .byte $07,$07,$07,$06,$06,$05,$04,$04
+    .byte $02,$01,$00,$07,$05,$03,$01,$00
+    .byte $06,$03,$01,$07,$05,$02,$00,$05
+    .byte $02,$00,$05,$02,$07,$04,$01,$06
+    .byte $04,$01,$06,$03,$00,$05,$02,$07
+    .byte $05,$02,$07,$05,$02,$00,$06,$04
+    .byte $01,$07,$06,$04,$02,$00,$07,$06
+    .byte $05,$03,$03,$02,$01,$01,$00,$00
+    .byte $00,$00,$00,$01,$01,$02,$03,$03
+    .byte $05,$06,$07,$00,$02,$04,$06,$07
+    .byte $01,$04,$06,$00,$02,$05,$07,$02
+    .byte $05,$07,$02,$05,$00,$03,$06,$01
+
+sintec_screen:
+    .byte $80,$80,$90,$90,$90,$A0,$A0,$B0
+    .byte $B0,$B0,$C0,$C0,$C0,$C0,$D0,$D0
+    .byte $D0,$E0,$E0,$E0,$E0,$E0,$F0,$F0
+    .byte $F0,$F0,$F0,$F0,$F0,$F0,$F0,$F0
+    .byte $F0,$F0,$F0,$F0,$F0,$F0,$F0,$F0
+    .byte $F0,$F0,$F0,$E0,$E0,$E0,$E0,$E0
+    .byte $D0,$D0,$D0,$C0,$C0,$C0,$C0,$B0
+    .byte $B0,$B0,$A0,$A0,$90,$90,$90,$80
+    .byte $80,$80,$70,$70,$70,$60,$60,$50
+    .byte $50,$50,$40,$40,$40,$40,$30,$30
+    .byte $30,$20,$20,$20,$20,$20,$10,$10
+    .byte $10,$10,$10,$10,$10,$10,$10,$10
+    .byte $10,$10,$10,$10,$10,$10,$10,$10
+    .byte $10,$10,$10,$20,$20,$20,$20,$20
+    .byte $30,$30,$30,$40,$40,$40,$40,$50
+    .byte $50,$50,$60,$60,$70,$70,$70,$80
+    .byte $80,$80,$90,$90,$90,$A0,$A0,$B0
+    .byte $B0,$B0,$C0,$C0,$C0,$C0,$D0,$D0
+    .byte $D0,$E0,$E0,$E0,$E0,$E0,$F0,$F0
+    .byte $F0,$F0,$F0,$F0,$F0,$F0,$F0,$F0
+    .byte $F0,$F0,$F0,$F0,$F0,$F0,$F0,$F0
+    .byte $F0,$F0,$F0,$E0,$E0,$E0,$E0,$E0
+    .byte $D0,$D0,$D0,$C0,$C0,$C0,$C0,$B0
+    .byte $B0,$B0,$A0,$A0,$90,$90,$90,$80
+    .byte $80,$80,$70,$70,$70,$60,$60,$50
+    .byte $50,$50,$40,$40,$40,$40,$30,$30
+    .byte $30,$20,$20,$20,$20,$20,$10,$10
+    .byte $10,$10,$10,$10,$10,$10,$10,$10
+    .byte $10,$10,$10,$10,$10,$10,$10,$10
+    .byte $10,$10,$10,$20,$20,$20,$20,$20
+    .byte $30,$30,$30,$40,$40,$40,$40,$50
+    .byte $50,$50,$60,$60,$70,$70,$70,$80
+
+
+
+
+.align 256
+badline_ysc:
+    .fill 256, $18 | ((0 + i) & 7)
 
 raster_00:
-    .fill 10, BLACK
-    .byte BLUE
-    .byte BLUE, BLUE, LIGHT_BLUE, BLUE, LIGHT_BLUE, LIGHT_BLUE, BLUE, LIGHT_BLUE
-    .byte LIGHT_BLUE, LIGHT_BLUE, CYAN, LIGHT_BLUE, CYAN, CYAN, LIGHT_BLUE, CYAN, CYAN
-    .byte CYAN, WHITE, WHITE, CYAN, WHITE, WHITE, CYAN, WHITE, WHITE
-    .byte WHITE, WHITE, CYAN, WHITE, WHITE, CYAN, WHITE, WHITE, CYAN
-    .byte CYAN, CYAN, LIGHT_BLUE, CYAN, CYAN, LIGHT_BLUE, CYAN, LIGHT_BLUE, LIGHT_BLUE
-    .byte LIGHT_BLUE, BLUE, LIGHT_BLUE, LIGHT_BLUE, BLUE, LIGHT_BLUE, BLUE, BLUE
-    .byte BLUE
-    .fill 10, BLACK
-    // 27 * 2 = 44
-
-tectec_00:
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-
-charset_pointer_00:
-    .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
-    .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
-    .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
-    .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
-    .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
-    .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
-    .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
-    .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
-    .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
-    .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
-    .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
-    .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
-    .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
-    .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
-    .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
-    .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
-    .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
-    .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
-    .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
-    .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
-    .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
-    .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
-    .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
-    .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
-    .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
-    .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
-    .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
-    .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
-    .byte $e6, $e6, $e6, $e6, $e6, $e6, $e6, $e6
-    .byte $e4, $e4, $e4, $e4, $e4, $e4, $e4, $e4
-    .byte $e2, $e2, $e2, $e2, $e2, $e2, $e2, $e2
-    .byte $e0, $e0, $e0, $e0, $e0, $e0, $e0, $e0
-
+    .byte 1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0
+    .byte 1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0
+    .byte 1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0
 
 // has to start on badline - 3
-.const START_LINE = $88
+.const START_LINE = $87
 
 .macro Delay(cycles) {
     .if (cycles < 0 || cycles == 1) {
@@ -112,19 +129,11 @@ charset_pointer_00:
     }
 }
 
-*= $4000
-charset_00:
-    .fill 2048, 00
-charset_01:
-    .fill 2048, 00
-charset_02:
-    .fill 2048, 00
-charset_03:
-    .fill 2048, 00
-
 *= $c000
 start:
-    Fill($20, $7800)
+    .for(var i=0; i<16; i++) {
+        Fill($20, $4400+(i*$400))
+    }
 
 prepare_charsets_and_screen:
     sei
@@ -134,29 +143,33 @@ prepare_charsets_and_screen:
     sta $01
 
     // copy charset to new locations, offset one char per line
-    ldx #0
+    ldx #$ff
+    
 !:
-    .for(var i=0; i<8; i++) {
-        lda $d000+(i*$100), x
-        .for(var j=0; j<4; j++) {
-            sta $4000+(i*$100)+($800*j)+(j*8), x
-        }
-    }
-    inx
+    lda $d000, x
+    sta $4000, x
+    lda $d100, x
+    sta $4100, x
+    dex
     bne !-
 
     pla
     sta $01
     cli
 
-write_all_chars_to_center_screen:
-    .for(var i=0; i<4; i++) {
-        ldx #$0
-    !:
-        txa
-        sta $79b8+(i*40),x
+write_logo_to_screens:
+    .for(var i=15; i>=0; i--) {
+        ldx #(i+0)
+!:
+        lda screen_logo+$300, x
+        sta $4700+($400*i)+i,x
+        lda screen_logo+$200, x
+        sta $4600+($400*i)+i,x
+        lda screen_logo+$100, x
+        sta $4500+($400*i)+i,x
+        lda screen_logo, x
+        sta $4400+($400*i)+i,x
         inx
-        cpx #40
         bne !-
     }
 
@@ -169,11 +182,11 @@ write_all_chars_to_center_screen:
     ora #%00000010
     sta $dd00
 
-    lda #$e0
-    sta $d018
-
     lda #$00
     sta $02
+
+    lda #$10
+    sta $d018
 
     InitIrq(<irq_sync_arm, >irq_sync_arm, START_LINE)
 
@@ -222,32 +235,29 @@ stable:
     // entering on cycle 1
     // delay until near the end of line,
     // leaving enough cycles to prepare next line.
-    :Delay(45) // cycle 1 + 50 : 51
+    :Delay(43) // cycle 1 + 40 : 41
 
-    // leave 2 + 4 + 4 cycles for color change
-    ldy tmp
-    //ldy #$0 // 2 cycles : 53
+    // leave 2 + 4 + 4 cycles for color change before next line
+    lda tmp // 48
+    and #$7f
+    sta tmp
+    tay
 
-    // we should enter stable on badline
 
-    .for (var i=0; i<40; i++) {
-        lda tectec_00, y // 4 cycles : 46
-        //sta $d020 // sta $d016  // 4 cycles : 50
-        sta $d016  // 4 cycles : 2
+    //tax     // 50
+    //inx
+    //inx
+    //ldy #0  // 52
 
-        lda charset_pointer_00, y // 56
-        sta $d018                 // 60
+    .break
 
-        iny        // 2 cycles : 52
-
-        // pad to next line depending on whether it's a badline
-        .var pad = 45
-    
-        .if ((i & 7) == 0) {
-            .eval pad = 2
-        }
-        
-        :Delay(pad)
+    .for (var i=0; i<64; i++) {
+        lda sintec_screen+i, y
+        sta $d018
+        lda badline_ysc + $8a + i
+        ldx sintec+i+1, y
+        sta $d011
+        stx $d016
     }
 
     nop
@@ -257,8 +267,14 @@ stable:
     and #$3f
     sta tmp*/
 
-    lda $e0
+    lda #$1b
+    sta $d011
+
+    lda #$10
     sta $d018
+
+    lda #$00
+    sta $d016
 
     lda #$0
     sta $d020

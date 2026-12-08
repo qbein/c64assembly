@@ -14,7 +14,7 @@ def generate_wave(start_angle, end_angle, count, offset, amplitude, degrees=True
         angle = start_angle + (end_angle - start_angle) * t
         if degrees:
             angle = math.radians(angle)
-        value = math.sin(angle) * amplitude + offset
+        value = math.sin(angle) * (amplitude-0.5) + offset-(0.5)
         table.append(value)
     return table
 
@@ -30,10 +30,41 @@ def combine_waves_cyclic(waves, out_count):
     return result
 
 
-def format_table(table, label: str, values_per_line=8):
+def format_table(table, label: str, type:str=None, screen:int=None, values_per_line=8):
+    if type == "techtech":
+        return format_table_for_techtech(table, label, values_per_line, screen)
+    else:
+        return format_table_for_screen(table, label, values_per_line)
+
+def format_table_for_techtech(table, label: str, values_per_line, screen: int):
+    """Format a numeric table for assembler or plain output."""
+    fmt_value = lambda v: f"${int(round(v)) & 0x07:02X}"
+    fmt_screen = lambda v: f"${(((int(round(v)) & 0xF8) >> 3) * screen + screen) & 0xFF:02X}"
+
+    lines = [f"{label}:"]
+    for i in range(0, len(table), values_per_line):
+        chunk = table[i : i + values_per_line]
+        line = "    .byte " + ",".join(fmt_value(v) for v in chunk)
+        lines.append(line)
+
+    if not any(x > 0x07 for x in table):
+        return "\n".join(lines)
+
+    lines.append("")
+    lines.append(f"{label}_screen:")
+
+    for i in range(0, len(table), values_per_line):
+        chunk = table[i : i + values_per_line]
+        line = "    .byte " + ",".join(fmt_screen(v) for v in chunk)
+        lines.append(line)
+
+    return "\n".join(lines)
+
+
+def format_table_for_screen(table, label: str, values_per_line):
     """Format a numeric table for assembler or plain output."""
     fmt_value = lambda v: f"${int(round(v)) & 0xFF:02X}"
-
+    
     lines = [f"{label}:"]
     for i in range(0, len(table), values_per_line):
         chunk = table[i : i + values_per_line]
@@ -45,12 +76,12 @@ def format_table(table, label: str, values_per_line=8):
 
     lines.append("")
     lines.append(f"{label}_ub:")
-
+    
     for i in range(0, len(table), values_per_line):
         chunk = table[i : i + values_per_line]
         line = "    .byte " + ",".join("1" if x > 0xFF else "0" for x in chunk)
         lines.append(line)
-
+    
     return "\n".join(lines)
 
 
@@ -115,7 +146,17 @@ def main():
         action="store_true",
         help="Display a matplotlib visualization of the sine table.",
     )
-    parser.add_argument("--suffix", type=str, default="x", help="Sin variable suffix")
+    parser.add_argument(
+        "--suffix", 
+        type=str, 
+        default="x", 
+        help="Sin variable suffix"
+    )
+    parser.add_argument(
+        "--techtech",
+        action="store_true",
+        help="Output for tech-tech"
+    )
 
     args = parser.parse_args()
     degrees = not args.radians
@@ -140,7 +181,11 @@ def main():
             # Output each individual wave table
             print(
                 format_table(
-                    wave, label=f"sin{idx + 1}", values_per_line=args.values_per_line
+                    wave,
+                    label=f"sin{idx + 1}",
+                    type="techtech" if args.techtech else "screen",
+                    screen=None,
+                    values_per_line=args.values_per_line,
                 )
             )
         print()
@@ -151,6 +196,8 @@ def main():
             format_table(
                 combined,
                 label=f"sin{args.suffix}",
+                type="techtech" if args.techtech else "screen",
+                screen=0x10,
                 values_per_line=args.values_per_line,
             )
         )
