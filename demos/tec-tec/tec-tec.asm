@@ -7,139 +7,103 @@
 *= $2000
 
 screen_logo:
-    .text " 01 hello world hello world hello world "
-    .text " 02 hello world hello world hello world "
-    .text " 03 hello world hello world hello world "
-    .text " 04 hello world hello world hello world "
-    .text " 05 hello world hello world hello world "
-    .text " 06 hello world hello world hello world "
-    .text " 07 hello world hello world hello world "
-    .text " 08 hello world hello world hello world "
-    .text " 09 hello world hello world hello world "
-    .text " 10 hello world hello world hello world "
-    .text " 11 hello world hello world hello world "
-    .text " 12 hello world hello world hello world "
-    .text " 13 hello world hello world hello world "
-    .text " 14 hello world hello world hello world "
-    .text " 15 hello world hello world hello world "
-    .text " 16 hello world hello world hello world "
-    .text " 17 hello world hello world hello world "
-    .text " 18 hello world hello world hello world "
-    .text " 19 hello world hello world hello world "
-    .text " 20 hello world hello world hello world "
-    .text " 21 hello world hello world hello world "
-    .text " 22 hello world hello world hello world "
-    .text " 23 hello world hello world hello world "
-    .text " 24 hello world hello world hello world "
-    .text " 25 hello world hello world hello world "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
+    .text "         xxx                            "
 
 .align 256
-tectec_00:
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $c8, $c9, $ca, $cb, $cc, $cd, $ce, $cf
-    .byte $cf, $cf, $cf, $cf, $cf, $cf, $cf, $cf
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $cf, $ce, $cd, $cc, $cb, $ca, $c9, $c8
-    .byte $c8, $c8, $c8, $c8, $c8, $c8, $c8, $c8
+sintec:
+    .byte $03,$06,$01,$04,$07,$02,$05,$00
+    .byte $02,$05,$00,$02,$05,$07,$01,$03
+    .byte $06,$00,$01,$03,$05,$07,$00,$01
+    .byte $02,$04,$04,$05,$06,$06,$07,$07
+    .byte $07,$07,$07,$06,$06,$05,$04,$04
+    .byte $02,$01,$00,$07,$05,$03,$01,$00
+    .byte $06,$03,$01,$07,$05,$02,$00,$05
+    .byte $02,$00,$05,$02,$07,$04,$01,$06
+    .byte $04,$01,$06,$03,$00,$05,$02,$07
+    .byte $05,$02,$07,$05,$02,$00,$06,$04
+    .byte $01,$07,$06,$04,$02,$00,$07,$06
+    .byte $05,$03,$03,$02,$01,$01,$00,$00
+    .byte $00,$00,$00,$01,$01,$02,$03,$03
+    .byte $05,$06,$07,$00,$02,$04,$06,$07
+    .byte $01,$04,$06,$00,$02,$05,$07,$02
+    .byte $05,$07,$02,$05,$00,$03,$06,$01
+    .byte $03,$06,$01,$04,$07,$02,$05,$00
+    .byte $02,$05,$00,$02,$05,$07,$01,$03
+    .byte $06,$00,$01,$03,$05,$07,$00,$01
+    .byte $02,$04,$04,$05,$06,$06,$07,$07
+    .byte $07,$07,$07,$06,$06,$05,$04,$04
+    .byte $02,$01,$00,$07,$05,$03,$01,$00
+    .byte $06,$03,$01,$07,$05,$02,$00,$05
+    .byte $02,$00,$05,$02,$07,$04,$01,$06
+    .byte $04,$01,$06,$03,$00,$05,$02,$07
+    .byte $05,$02,$07,$05,$02,$00,$06,$04
+    .byte $01,$07,$06,$04,$02,$00,$07,$06
+    .byte $05,$03,$03,$02,$01,$01,$00,$00
+    .byte $00,$00,$00,$01,$01,$02,$03,$03
+    .byte $05,$06,$07,$00,$02,$04,$06,$07
+    .byte $01,$04,$06,$00,$02,$05,$07,$02
+    .byte $05,$07,$02,$05,$00,$03,$06,$01
 
-.align 256
-charset_pointer_00:
-    .byte $10, $10, $10, $10, $10, $10, $10, $10
-    .byte $20, $20, $20, $20, $20, $20, $20, $20
-    .byte $30, $30, $30, $30, $30, $30, $30, $30
-    .byte $40, $40, $40, $40, $40, $40, $40, $40
-    .byte $50, $50, $50, $50, $50, $50, $50, $50
-    .byte $60, $60, $60, $60, $60, $60, $60, $60
-    .byte $70, $70, $70, $70, $70, $70, $70, $70
-    .byte $80, $80, $80, $80, $80, $80, $80, $80
-    .byte $90, $90, $90, $90, $90, $90, $90, $90
-    .byte $a0, $a0, $a0, $a0, $a0, $a0, $a0, $a0
-    .byte $b0, $b0, $b0, $b0, $b0, $b0, $b0, $b0
-    .byte $c0, $c0, $c0, $c0, $c0, $c0, $c0, $c0
-    .byte $d0, $d0, $d0, $d0, $d0, $d0, $d0, $d0
-    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
-    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
-    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
-    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
-    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
-    .byte $d0, $d0, $d0, $d0, $d0, $d0, $d0, $d0
-    .byte $c0, $c0, $c0, $c0, $c0, $c0, $c0, $c0
-    .byte $b0, $b0, $b0, $b0, $b0, $b0, $b0, $b0
-    .byte $a0, $a0, $a0, $a0, $a0, $a0, $a0, $a0
-    .byte $90, $90, $90, $90, $90, $90, $90, $90
-    .byte $80, $80, $80, $80, $80, $80, $80, $80
-    .byte $70, $70, $70, $70, $70, $70, $70, $70
-    .byte $60, $60, $60, $60, $60, $60, $60, $60
-    .byte $50, $50, $50, $50, $50, $50, $50, $50
-    .byte $40, $40, $40, $40, $40, $40, $40, $40
-    .byte $30, $30, $30, $30, $30, $30, $30, $30
-    .byte $20, $20, $20, $20, $20, $20, $20, $20
-    .byte $10, $10, $10, $10, $10, $10, $10, $10
-    .byte $10, $10, $10, $10, $10, $10, $10, $10
-    .byte $10, $10, $10, $10, $10, $10, $10, $10
+sintec_screen:
+    .byte $80,$80,$90,$90,$90,$A0,$A0,$B0
+    .byte $B0,$B0,$C0,$C0,$C0,$C0,$D0,$D0
+    .byte $D0,$E0,$E0,$E0,$E0,$E0,$F0,$F0
+    .byte $F0,$F0,$F0,$F0,$F0,$F0,$F0,$F0
+    .byte $F0,$F0,$F0,$F0,$F0,$F0,$F0,$F0
+    .byte $F0,$F0,$F0,$E0,$E0,$E0,$E0,$E0
+    .byte $D0,$D0,$D0,$C0,$C0,$C0,$C0,$B0
+    .byte $B0,$B0,$A0,$A0,$90,$90,$90,$80
+    .byte $80,$80,$70,$70,$70,$60,$60,$50
+    .byte $50,$50,$40,$40,$40,$40,$30,$30
+    .byte $30,$20,$20,$20,$20,$20,$10,$10
+    .byte $10,$10,$10,$10,$10,$10,$10,$10
+    .byte $10,$10,$10,$10,$10,$10,$10,$10
+    .byte $10,$10,$10,$20,$20,$20,$20,$20
+    .byte $30,$30,$30,$40,$40,$40,$40,$50
+    .byte $50,$50,$60,$60,$70,$70,$70,$80
+    .byte $80,$80,$90,$90,$90,$A0,$A0,$B0
+    .byte $B0,$B0,$C0,$C0,$C0,$C0,$D0,$D0
+    .byte $D0,$E0,$E0,$E0,$E0,$E0,$F0,$F0
+    .byte $F0,$F0,$F0,$F0,$F0,$F0,$F0,$F0
+    .byte $F0,$F0,$F0,$F0,$F0,$F0,$F0,$F0
+    .byte $F0,$F0,$F0,$E0,$E0,$E0,$E0,$E0
+    .byte $D0,$D0,$D0,$C0,$C0,$C0,$C0,$B0
+    .byte $B0,$B0,$A0,$A0,$90,$90,$90,$80
+    .byte $80,$80,$70,$70,$70,$60,$60,$50
+    .byte $50,$50,$40,$40,$40,$40,$30,$30
+    .byte $30,$20,$20,$20,$20,$20,$10,$10
+    .byte $10,$10,$10,$10,$10,$10,$10,$10
+    .byte $10,$10,$10,$10,$10,$10,$10,$10
+    .byte $10,$10,$10,$20,$20,$20,$20,$20
+    .byte $30,$30,$30,$40,$40,$40,$40,$50
+    .byte $50,$50,$60,$60,$70,$70,$70,$80
 
-.align 256
-charset_pointer_01:
-    .byte $10, $20, $30, $40, $50, $60, $70, $80
-    .byte $a0, $b0, $c0, $d0, $e0, $f0, $e0, $d0
-    .byte $c0, $b0, $a0, $90, $80, $70, $60, $50
-    .byte $40, $30, $20, $10, $20, $30, $40, $50
-    .byte $50, $50, $50, $50, $50, $50, $50, $50
-    .byte $60, $60, $60, $60, $60, $60, $60, $60
-    .byte $70, $70, $70, $70, $70, $70, $70, $70
-    .byte $80, $80, $80, $80, $80, $80, $80, $80
-    .byte $90, $90, $90, $90, $90, $90, $90, $90
-    .byte $a0, $a0, $a0, $a0, $a0, $a0, $a0, $a0
-    .byte $b0, $b0, $b0, $b0, $b0, $b0, $b0, $b0
-    .byte $c0, $c0, $c0, $c0, $c0, $c0, $c0, $c0
-    .byte $d0, $d0, $d0, $d0, $d0, $d0, $d0, $d0
-    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
-    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
-    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
-    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
-    .byte $f0, $f0, $f0, $f0, $f0, $f0, $f0, $f0
-    .byte $d0, $d0, $d0, $d0, $d0, $d0, $d0, $d0
-    .byte $c0, $c0, $c0, $c0, $c0, $c0, $c0, $c0
-    .byte $b0, $b0, $b0, $b0, $b0, $b0, $b0, $b0
-    .byte $a0, $a0, $a0, $a0, $a0, $a0, $a0, $a0
-    .byte $90, $90, $90, $90, $90, $90, $90, $90
-    .byte $80, $80, $80, $80, $80, $80, $80, $80
-    .byte $70, $70, $70, $70, $70, $70, $70, $70
-    .byte $60, $60, $60, $60, $60, $60, $60, $60
-    .byte $50, $50, $50, $50, $50, $50, $50, $50
-    .byte $40, $40, $40, $40, $40, $40, $40, $40
-    .byte $30, $30, $30, $30, $30, $30, $30, $30
-    .byte $20, $20, $20, $20, $20, $20, $20, $20
-    .byte $10, $10, $10, $10, $10, $10, $10, $10
-    .byte $10, $10, $10, $10, $10, $10, $10, $10
-    .byte $10, $10, $10, $10, $10, $10, $10, $10
+
+
 
 .align 256
 badline_ysc:
@@ -271,10 +235,15 @@ stable:
     // entering on cycle 1
     // delay until near the end of line,
     // leaving enough cycles to prepare next line.
-    :Delay(51) // cycle 1 + 40 : 41
+    :Delay(43) // cycle 1 + 40 : 41
 
     // leave 2 + 4 + 4 cycles for color change before next line
-    ldy tmp // 48
+    lda tmp // 48
+    and #$7f
+    sta tmp
+    tay
+
+
     //tax     // 50
     //inx
     //inx
@@ -282,11 +251,11 @@ stable:
 
     .break
 
-    .for (var i=0; i<8*8; i++) {
-        lda charset_pointer_00+i, y
+    .for (var i=0; i<64; i++) {
+        lda sintec_screen+i, y
         sta $d018
         lda badline_ysc + $8a + i
-        ldx tectec_00+i, y
+        ldx sintec+i+1, y
         sta $d011
         stx $d016
     }
